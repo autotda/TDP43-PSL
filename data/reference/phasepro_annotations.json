@@ -1,0 +1,35 @@
+{
+  "segment": "N-terminal region (ubiquitin-like domain+disordered region); C-terminal region (prion-like domain, low complexity, G-rich IDR)",
+  "boundaries": "1-102; 263-414",
+  "region_ref": "29555476",
+  "variants": [
+    {
+      "variant": "Q331K",
+      "pmid": "30100264"
+    },
+    {
+      "variant": "G348C",
+      "pmid": "21173160"
+    },
+    {
+      "variant": "R361S",
+      "pmid": "21257637"
+    },
+    {
+      "variant": "M337V",
+      "pmid": "28265061"
+    },
+    {
+      "variant": "G298S",
+      "pmid": "28265061"
+    },
+    {
+      "variant": "S2_M85del",
+      "pmid": "30100264"
+    },
+    {
+      "variant": "M1_C175del",
+      "pmid": "30100264"
+    }
+  ]
+}

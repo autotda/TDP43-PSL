@@ -1,0 +1,7 @@
+-r requirements.txt
+gudhi==3.11.0
+scipy==1.17.1
+matplotlib==3.10.8
+pandas==2.3.3
+pytest==8.4.2
+petls==1.0.1 ; sys_platform == "linux" and platform_machine == "x86_64"

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "options": {
+    "native": false,
+    "extended": false,
+    "feature_shuffles": 0,
+    "dcd_frames": 0,
+    "workers": 1,
+    "md_steps": 2,
+    "md_case": "A315T_CTD_LCD_RNA_containing_cpu_probe100k",
+    "md_only": true,
+    "figure": false
+  },
+  "python": "3.11.14",
+  "versions": {
+    "numpy": "2.4.2",
+    "PyYAML": "6.0.3",
+    "OpenMM": "8.2.0"
+  },
+  "files_verified": 109,
+  "new_integration": {
+    "case": "A315T_CTD_LCD_RNA_containing_cpu_probe100k",
+    "steps": 2,
+    "stride": 2,
+    "potential_energy_kJ_mol": -9552.734737695562
+  }
+}

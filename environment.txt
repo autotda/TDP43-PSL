@@ -1,0 +1,3 @@
+-r requirements-figure.txt
+-r requirements-md.txt
+-r requirements-build.txt

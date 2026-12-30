@@ -1,0 +1,42 @@
+{
+  "baseline_scores": {
+    "WT": 50.0,
+    "M337V": 50.77525027360387,
+    "A315T": 50.14117049712483,
+    "Q331K": 50.48433388848608,
+    "Q343R": 50.45515322187852
+  },
+  "rank1_frequency": {
+    "WT": 0.0,
+    "M337V": 1.0,
+    "A315T": 0.0,
+    "Q331K": 0.0,
+    "Q343R": 0.0
+  },
+  "pairwise_win_frequency": {
+    "M337V_vs_A315T": 1.0,
+    "M337V_vs_Q331K": 1.0,
+    "M337V_vs_Q343R": 1.0,
+    "M337V_vs_WT": 1.0
+  },
+  "runner_up_gap_ci": {
+    "low": 0.03450074522850563,
+    "median": 0.3180402946417722,
+    "high": 0.6500459516466555
+  },
+  "pca_meta": {
+    "explained_variance_ratio_pc1": 0.722302614144285,
+    "pc1_loadings": {
+      "d0_min_nonzero_weighted_mean": 0.4595618963106385,
+      "d0_max_eigenvalue_weighted_mean": 0.4232340481888749,
+      "d1_min_nonzero_weighted_mean": 0.5627039923126416,
+      "d1_betti_estimate_weighted_mean": 0.5413317106437061
+    },
+    "pc1_abs_weights": {
+      "d0_min_nonzero_weighted_mean": 0.2313038937642793,
+      "d0_max_eigenvalue_weighted_mean": 0.2130195825755173,
+      "d1_min_nonzero_weighted_mean": 0.2832167451294549,
+      "d1_betti_estimate_weighted_mean": 0.27245977853074854
+    }
+  }
+}

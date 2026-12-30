@@ -1,0 +1,5 @@
+﻿variant,condition,frames,mean,median,final,tail_frames,tail_mean,frames_at_ceiling,frames_gt70,frames_lt50
+M337V,protein only,400,58.64475,52.394999999999996,72.25,100,59.7306,42,102,176
+M337V,RNA containing,425,55.11303529411765,48.22,36.98,100,54.7668,36,80,234
+A315T,protein only,20,61.0395,54.989999999999995,45.29,10,69.067,1,3,8
+A315T,RNA containing,20,56.951,51.22,45.88,10,46.351,2,3,9

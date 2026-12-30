@@ -1,0 +1,22 @@
+# Data provenance and attribution
+
+The accession is UniProtKB Q13148 (TARDBP, human). All database processing uses local snapshots, not live query results. Version changes at the provider can change annotations. The root checksum manifest covers the packaged input files. Database snapshots are not offered under a new blanket license.
+
+| Resource | Retained material and attribution |
+|---|---|
+| [UniProt Consortium, Q13148](https://www.uniprot.org/uniprotkb/Q13148/entry) | JSON, FASTA and TSV in data/raw. [UniProt terms](https://www.uniprot.org/help/license); CC BY 4.0. |
+| [DisProt, DP01108](https://www.disprot.org/DP01108) | Local record and disorder annotations. [DisProt attribution](https://www.disprot.org/about); CC BY 4.0. |
+| [PhaSePro, Q13148](https://phasepro.elte.hu/entry/Q13148) | The public input contains the two mapped regions, seven variant identifiers and associated PubMed IDs used to build the graph. It excludes the full entry and narrative notes. See Mészáros et al., [Nucleic Acids Research](https://doi.org/10.1093/nar/gkz848) and the [provider's download page](https://phasepro.elte.hu/download). |
+| [NCBI ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) | TARDBP search identifiers and aggregated entry summaries. [NCBI policies](https://www.ncbi.nlm.nih.gov/home/about/policies/). These database records are inputs, not independent clinical validation. |
+| [RCSB Protein Data Bank](https://www.rcsb.org/) | PDB entry metadata corresponding to Q13148 cross-references. The public snapshot omits contact-author email values. See [RCSB data policies](https://www.rcsb.org/pages/policies), including exceptions for integrated sources. |
+| [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/entry/Q13148) | Model AF-Q13148-F1 v6 (Google DeepMind and EMBL-EBI), prediction metadata and confidence values. [Terms](https://alphafold.ebi.ac.uk/assets/License-Disclaimer.pdf), CC BY 4.0. The plotted structure is a prediction. |
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies as specified by the individual providers. Deposited tables integrate and transform the above annotations. See the 17 assay-specific rows in `data/reference/literature_evidence_by_assay.csv` for study DOIs, PMIDs and source locations. No full-text articles are included.
+
+## Computational records
+
+- Persistent spectra: [PETLS 1.0.1](https://pypi.org/project/petls/1.0.1/) and [GUDHI](https://gudhi.inria.fr/). The native backend is installed separately. The graph, spectra, bootstrap indices and analysis protocol are supplied as data.
+- The CALVADOS working checkout was based on [KULL-Centre/CALVADOS, dc5beac](https://github.com/KULL-Centre/CALVADOS/tree/dc5beac158b72262f585947487c1dd8ef1602a18). Local BLOCKING files differed from the checkout. Neither that analysis library nor the CALVADOS source tree is bundled. The original CALVADOS residue tables match `calvados/data/residues.csv` and `examples/single_RNA/residues_C2RNA.csv`. See [upstream license](notices/CALVADOS-LICENSE.txt).
+- The archived simulations used [OpenMM](https://openmm.org/) 8.2. `data/trajectories/<case>/` contains the original trajectory as `trajectory.dcd`, the original serialized System as `system.xml` and the starting structure as `start.pdb` (protein_initial.pdb or the RNA-containing top.pdb). Corresponding `config.yaml`, `components.yaml`, FASTA files and residue parameters are under `data/reference/simulation_parameters/<case>/`. Workstation-specific paths in the parameter files are now basenames.
+- A historic identifier, `rna_rescue`, maps to the RNA-containing condition. The supplied RNA sequence is a generic 12-mer of r symbols. Protein-only systems use 24 chains in a 36 nm box. The 38 nm systems include 24 protein chains and eight RNA chains. Field `time_min` in the archived interval CSVs is a zero-based saved-frame index. The projection uses the nearest chain center to the global coordinate mean in each frame and the original Euclidean distances, without a new periodic-boundary correction. The coordinate reader targets these specific OpenMM DCD layouts, not arbitrary trajectories.
+- `data/dynamic/` contains the long-run baseline, four alternate cutoff settings and the short A315T panel. For A315T, the reported mean gap subtracts the two condition means rounded to three decimals; block calculations use the underlying frame scores. M337V block summaries use 10-frame blocks in the last 100 saved frames. A315T uses 5-frame blocks across the 20 saved frames.

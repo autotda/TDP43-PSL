@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv*/
+results/
+*.egg-info/
+.DS_Store
+Thumbs.db
+data/raw/external/phasepro_*.json

@@ -1,0 +1,1147 @@
+{
+  "acc": "Q13148",
+  "uniref50": "UniRef50_Q13148",
+  "uniref90": "UniRef90_Q13148",
+  "uniref100": "UniRef100_Q13148",
+  "released": "2018_11",
+  "dataset": [
+    "Condensates-related proteins",
+    "RNA-binding proteins"
+  ],
+  "sequence": "MSEYIRVTEDENDEPIEIPSEDDGTVLLSTVTAQFPGACGLRYRNPVSQCMRGVRLVEGILHAPDAGWGNLVYVVNYPKDNKRKMDETDASSAVKVKRAVQKTSDLIVLGLPWKTTEQDLKEYFSTFGEVLMVQVKKDLKTGHSKGFGFVRFTEYETQVKVMSQRHMIDGRWCDCKLPNSKQSQDEPLRSRKVFVGRCTEDMTEDELREFFSQYGDVMDVFIPKPFRAFAFVTFADDQIAQSLCGEDLIIKGISVHISNAEPKHNSNRQLERSGRFGGNPGGFGNQGGFGNSRGGGAGLGNNQGSNMGGGMNFGAFSINPAMMAAAQAALQSSWGMMGMLASQQNQSGPSGNNQNQGNMQREPNQAFGSGNNSYSGSNSGAAIGWGSASNAGSGSGFNGGFGSSMDSKSSGWGM",
+  "taxonomy": [
+    "Eukaryota",
+    "Metazoa",
+    "Chordata",
+    "Craniata",
+    "Vertebrata",
+    "Euteleostomi",
+    "Mammalia",
+    "Eutheria",
+    "Euarchontoglires",
+    "Primates",
+    "Haplorrhini",
+    "Catarrhini",
+    "Hominidae",
+    "Homo"
+  ],
+  "creator": "ireményi",
+  "length": 414,
+  "ncbi_taxon_id": 9606,
+  "features": {
+    "pfam": [
+      {
+        "id": "PF00076",
+        "name": "RNA recognition motif",
+        "start": 106,
+        "end": 164
+      },
+      {
+        "id": "PF00076",
+        "name": "RNA recognition motif",
+        "start": 193,
+        "end": 241
+      },
+      {
+        "id": "PF18694",
+        "name": "TAR DNA-binding protein 43, N-terminal domain",
+        "start": 4,
+        "end": 76
+      },
+      {
+        "id": "PF20910",
+        "name": "TAR DNA-binding protein 43, C-terminal",
+        "start": 262,
+        "end": 371
+      }
+    ],
+    "gene3D": [
+      {
+        "start": 189,
+        "end": 269,
+        "id": "3.30.70.330",
+        "name": "3.30.70.330"
+      },
+      {
+        "start": 92,
+        "end": 188,
+        "id": "3.30.70.330",
+        "name": "3.30.70.330"
+      }
+    ]
+  },
+  "date": "2018-06-18T15:36:33.000Z",
+  "organism": "Homo sapiens",
+  "disprot_id": "DP01108",
+  "name": "TAR DNA-binding protein 43",
+  "genes": [
+    {
+      "name": {
+        "value": "TARDBP",
+        "evidences": [
+          {
+            "code": "ECO:0000303",
+            "source": {
+              "name": "PubMed",
+              "id": "18396105",
+              "url": "http://www.ncbi.nlm.nih.gov/pubmed/18396105",
+              "alternativeUrl": "https://europepmc.org/abstract/MED/18396105"
+            }
+          },
+          {
+            "code": "ECO:0000312",
+            "source": {
+              "name": "HGNC",
+              "id": "HGNC:11571",
+              "url": "https://www.genenames.org/cgi-bin/gene_symbol_report?hgnc_id=HGNC:11571"
+            }
+          }
+        ]
+      },
+      "synonyms": [
+        {
+          "value": "TDP43",
+          "evidences": [
+            {
+              "code": "ECO:0000303",
+              "source": {
+                "name": "PubMed",
+                "id": "7745706",
+                "url": "http://www.ncbi.nlm.nih.gov/pubmed/7745706",
+                "alternativeUrl": "https://europepmc.org/abstract/MED/7745706"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "number_ambiguous_regions": 0,
+  "number_obsolete_regions": 2,
+  "disorder_content": 0.3671497584541063,
+  "regions_counter": 24,
+  "regions": [
+    {
+      "term_namespace": "Structural state",
+      "ec_ontology": "ECO",
+      "end": 414,
+      "region_id": "DP01108r001",
+      "released": "2022_03",
+      "ec_id": "ECO:0006165",
+      "reference_html": "TAR DNA-binding protein 43 (TDP-43) liquid-liquid phase separation is mediated by just a few aromatic residues. <i> Li HR, Chiang WC, Chou PC, Wang WJ, Huang JR. </i> J Biol Chem, 2018",
+      "statement": [
+        {
+          "text": "Furthermore, the fact that the LLPS of this intrinsically disordered domain is controlled by just a few residues may explain the unusual droplet form of TDP-43 (9).",
+          "type": "Figure"
+        },
+        {
+          "text": "The HSQC showed in the article is a typical IDP spectra, but it was taken for granted and not specified.",
+          "type": "Curator statement"
+        }
+      ],
+      "term_id": "IDPO:0000002",
+      "curator_id": "esalladini",
+      "start": 266,
+      "term_ontology": "IDPO",
+      "curator_name": "Edoardo Salladini",
+      "ec_name": "nuclear magnetic resonance spectroscopy evidence used in manual assertion",
+      "version": 3,
+      "curator_orcid": "0000-0002-5152-5953",
+      "date": "2022-02-14T09:00:00.000Z",
+      "reference_source": "pmid",
+      "term_name": "disorder",
+      "reference_id": "29511089",
+      "ec_go": "EXP",
+      "disprot_namespace": "Structural state",
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:01:57.798Z"
+      }
+    },
+    {
+      "start": 266,
+      "end": 414,
+      "reference_id": "29511089",
+      "reference_source": "pmid",
+      "reference_html": "TAR DNA-binding protein 43 (TDP-43) liquid-liquid phase separation is mediated by just a few aromatic residues. <i> Li HR, Chiang WC, Chou PC, Wang WJ, Huang JR. </i> J Biol Chem, 2018",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0001232",
+      "ec_ontology": "ECO",
+      "ec_name": "microscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r003",
+      "statement": [
+        {
+          "text": "We also collected time-lapse micrographs from low to high and then back to low temperatures to confirm the reversibility of the process (Fig. 2C, and supporting Movie S1).",
+          "type": "Results"
+        },
+        {
+          "text": "At 5 °C and a protein concentration of 20 μm, clear evidence of LLPS was only observed for the WT sample (Fig. 3A).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:57.644Z"
+      }
+    },
+    {
+      "start": 266,
+      "end": 414,
+      "reference_id": "29511089",
+      "reference_source": "pmid",
+      "reference_html": "TAR DNA-binding protein 43 (TDP-43) liquid-liquid phase separation is mediated by just a few aromatic residues. <i> Li HR, Chiang WC, Chou PC, Wang WJ, Huang JR. </i> J Biol Chem, 2018",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006307",
+      "ec_ontology": "ECO",
+      "ec_name": "turbidity measurement evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r004",
+      "statement": [
+        {
+          "text": "We measured the turbidity of the WT sample (the optical density at 600 nm, OD600 nm, Fig. 2A) and recorded micrographs of the condensates at different static temperatures (Fig. 2B) to confirm the occurrence of LLPS.",
+          "type": "Results"
+        },
+        {
+          "text": "At 5 °C and a protein concentration of 20 μm, clear evidence of LLPS was only observed for the WT sample (Fig. 3A).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:56.907Z"
+      }
+    },
+    {
+      "start": 267,
+      "end": 414,
+      "reference_id": "27545621",
+      "reference_source": "pmid",
+      "reference_html": "ALS Mutations Disrupt Phase Separation Mediated by α-Helical Structure in the TDP-43 Low-Complexity C-Terminal Domain. <i> Conicella AE, Zerze GH, Mittal J, Fawzi NL. </i> Structure, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "IDPO:0000002",
+      "term_name": "disorder",
+      "term_namespace": "Structural state",
+      "term_ontology": "IDPO",
+      "ec_id": "ECO:0006165",
+      "ec_ontology": "ECO",
+      "ec_name": "nuclear magnetic resonance spectroscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 2,
+      "region_id": "DP01108r005",
+      "statement": [
+        {
+          "text": "The two dimensional NMR spectrum of the TDP-43 C-terminal domain serves as a fingerprint of protein structure, with a narrow range of 1H chemical shifts consistent with predominant disorder (Figure 1A).",
+          "type": "Results"
+        },
+        {
+          "text": "For the majority of the domain, the difference between the observed Cα and Cβ chemical shift values and those predicted for an entirely disordered protein, δΔCα-δΔCβ, do not exceed ±0.75 ppm, consistent with intrinsic disorder.",
+          "type": "Results"
+        },
+        {
+          "text": "The narrow assigned 1H-15N HSQC of TDP-43267–414 suggests the domain is primarily intrinsically disordered.",
+          "type": "Figure"
+        }
+      ],
+      "ec_go": "EXP",
+      "disprot_namespace": "Structural state",
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:01:56.505Z"
+      }
+    },
+    {
+      "start": 267,
+      "end": 414,
+      "reference_id": "27545621",
+      "reference_source": "pmid",
+      "reference_html": "ALS Mutations Disrupt Phase Separation Mediated by α-Helical Structure in the TDP-43 Low-Complexity C-Terminal Domain. <i> Conicella AE, Zerze GH, Mittal J, Fawzi NL. </i> Structure, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0001232",
+      "ec_ontology": "ECO",
+      "ec_name": "microscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r006",
+      "statement": [
+        {
+          "text": "However, upon addition of 150 mM NaCl, the domain rapidly undergoes LLPS (Figure 3A top). These assemblies appear as dynamic, high protein concentration liquid droplets that flow and fuse and show effectively complete fluorescence recovery after photobleaching (FRAP), highlighting their liquid-like character (Figure 3C and Movie S1).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:55.404Z"
+      }
+    },
+    {
+      "start": 267,
+      "end": 414,
+      "reference_id": "27545621",
+      "reference_source": "pmid",
+      "reference_html": "ALS Mutations Disrupt Phase Separation Mediated by α-Helical Structure in the TDP-43 Low-Complexity C-Terminal Domain. <i> Conicella AE, Zerze GH, Mittal J, Fawzi NL. </i> Structure, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006067",
+      "ec_ontology": "ECO",
+      "ec_name": "fluorescence recovery after photobleaching evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r007",
+      "statement": [
+        {
+          "text": "However, upon addition of 150 mM NaCl, the domain rapidly undergoes LLPS (Figure 3A top). These assemblies appear as dynamic, high protein concentration liquid droplets that flow and fuse and show effectively complete fluorescence recovery after photobleaching (FRAP), highlighting their liquid-like character (Figure 3C and Movie S1).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:03:02.054Z"
+      }
+    },
+    {
+      "start": 267,
+      "end": 414,
+      "reference_id": "27545621",
+      "reference_source": "pmid",
+      "reference_html": "ALS Mutations Disrupt Phase Separation Mediated by α-Helical Structure in the TDP-43 Low-Complexity C-Terminal Domain. <i> Conicella AE, Zerze GH, Mittal J, Fawzi NL. </i> Structure, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006307",
+      "ec_ontology": "ECO",
+      "ec_name": "turbidity measurement evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r008",
+      "statement": [
+        {
+          "text": "The extent of phase separation increases with increasing salt concentration as monitored by turbidity.",
+          "type": "Figure"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:53.935Z"
+      }
+    },
+    {
+      "start": 321,
+      "end": 343,
+      "reference_id": "27545621",
+      "reference_source": "pmid",
+      "reference_html": "ALS Mutations Disrupt Phase Separation Mediated by α-Helical Structure in the TDP-43 Low-Complexity C-Terminal Domain. <i> Conicella AE, Zerze GH, Mittal J, Fawzi NL. </i> Structure, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006307",
+      "ec_ontology": "ECO",
+      "ec_name": "turbidity measurement evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r009",
+      "statement": [
+        {
+          "text": "Interestingly, both removal of the region harboring the α-helical structure and these mutations (Δ321–343) as well as introduction of the helix-breaking A326P resulted in loss of phase separation, suggesting that the helical region is important for LLPS. ",
+          "type": "Figure"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:52.289Z"
+      }
+    },
+    {
+      "start": 266,
+      "end": 414,
+      "reference_id": "28988034",
+      "reference_source": "pmid",
+      "reference_html": "The physical forces mediating self-association and phase-separation in the C-terminal domain of TDP-43. <i> Li HR, Chen TC, Hsiao CL, Shi L, Chou CY, Huang JR. </i> Biochim Biophys Acta Proteins Proteom, 2018",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0001232",
+      "ec_ontology": "ECO",
+      "ec_name": "microscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r010",
+      "statement": [
+        {
+          "text": "The TDP-43266–414 variants undergo LLPS at different temperatures and have different NMR signal intensity profiles.",
+          "type": "Results"
+        },
+        {
+          "text": "We observed that wild-type TDP-43266–414 showed reversible LLPS when we lowered the temperature (Fig. 2 a and b; all samples returned to the original transparency either from observing the microscope image or from its turbidity).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:51.251Z"
+      }
+    },
+    {
+      "start": 266,
+      "end": 414,
+      "reference_id": "28988034",
+      "reference_source": "pmid",
+      "reference_html": "The physical forces mediating self-association and phase-separation in the C-terminal domain of TDP-43. <i> Li HR, Chen TC, Hsiao CL, Shi L, Chou CY, Huang JR. </i> Biochim Biophys Acta Proteins Proteom, 2018",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0140693",
+      "term_name": "molecular condensate scaffold activity",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006307",
+      "ec_ontology": "ECO",
+      "ec_name": "turbidity measurement evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r011",
+      "statement": [
+        {
+          "text": "The TDP-43266–414 variants undergo LLPS at different temperatures and have different NMR signal intensity profiles.",
+          "type": "Results"
+        },
+        {
+          "text": "We observed that wild-type TDP-43266–414 showed reversible LLPS when we lowered the temperature (Fig. 2 a and b; all samples returned to the original transparency either from observing the microscope image or from its turbidity).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding and bringing together two or more macromolecules in contact, permitting those molecules to organize as a molecular condensate.\" [PMID:28225081]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:50.659Z"
+      }
+    },
+    {
+      "start": 266,
+      "end": 414,
+      "reference_id": "28988034",
+      "reference_source": "pmid",
+      "reference_html": "The physical forces mediating self-association and phase-separation in the C-terminal domain of TDP-43. <i> Li HR, Chen TC, Hsiao CL, Shi L, Chou CY, Huang JR. </i> Biochim Biophys Acta Proteins Proteom, 2018",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0043232",
+      "term_name": "intracellular non-membrane-bounded organelle",
+      "term_namespace": "Cellular component",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006307",
+      "ec_ontology": "ECO",
+      "ec_name": "turbidity measurement evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r012",
+      "statement": [
+        {
+          "text": "We found that TDP-43266–414 turned into hydrogel even in 8 M urea when the protein concentration is high (above 500 μM).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Organized structure of distinctive morphology and function, not bounded by a lipid bilayer membrane and occurring within the cell. Includes ribosomes, the cytoskeleton and chromosomes.\" [GOC:go_curators]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": false,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:48.753Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "IDPO:0000002",
+      "term_name": "disorder",
+      "term_namespace": "Structural state",
+      "term_ontology": "IDPO",
+      "ec_id": "ECO:0006204",
+      "ec_ontology": "ECO",
+      "ec_name": "far-UV circular dichroism evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 2,
+      "region_id": "DP01108r013",
+      "statement": [
+        {
+          "text": "As judged by its far-ultraviolet (UV) CD spectrum with the maximal negative signal at 199 nm and no positive signal at 190 nm (Fig 1B), it appears to be highly disordered without any stable secondary structure.",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "disprot_namespace": "Structural state",
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:01:55.021Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "IDPO:0000002",
+      "term_name": "disorder",
+      "term_namespace": "Structural state",
+      "term_ontology": "IDPO",
+      "ec_id": "ECO:0006165",
+      "ec_ontology": "ECO",
+      "ec_name": "nuclear magnetic resonance spectroscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 2,
+      "region_id": "DP01108r014",
+      "statement": [
+        {
+          "text": "Moreover, it has a 1H-15N heteronuclear single quantum coherence spectroscopy (HSQC) spectrum with very narrow 1H (0.86 ppm) and 15N (17.84 ppm) spectral dispersions in which three Trp residues have their sidechain HSQC peaks largely overlapped (Fig 1C). These observations indicate that it also has no tight tertiary packing.",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "disprot_namespace": "Structural state",
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:01:54.722Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0043232",
+      "term_name": "intracellular non-membrane-bounded organelle",
+      "term_namespace": "Cellular component",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006204",
+      "ec_ontology": "ECO",
+      "ec_name": "far-UV circular dichroism evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r015",
+      "statement": [
+        {
+          "text": "Interestingly, the sample, even at a concentration of 20 μM, started to self-associate in pH 6.8 buffer, as monitored by CD (Fig 1B). After 1 d, the CD signal intensity showed a slight reduction, while after 4 d, the CD spectrum changed dramatically which is similar to what have been observed on the soluble β-stranded oligomers formed by the peptides derived from the TDP-43 prion-like domain [43–45]. After 8 d, no further changes were detected and also no visible aggregate was formed. This implies that the wild-type prion-like domain is able to progressively assemble into larger but soluble oligomers at neutral pH. The deconvolution analysis of the CD spectra revealed that the soluble oligomer formed at 8 d contains ~3% helical but ~72% β-sheet and β-turn, as well as ~25% random coil conformations.",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Organized structure of distinctive morphology and function, not bounded by a lipid bilayer membrane and occurring within the cell. Includes ribosomes, the cytoskeleton and chromosomes.\" [GOC:go_curators]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": false,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:48.060Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0043232",
+      "term_name": "intracellular non-membrane-bounded organelle",
+      "term_namespace": "Cellular component",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006165",
+      "ec_ontology": "ECO",
+      "ec_name": "nuclear magnetic resonance spectroscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r016",
+      "statement": [
+        {
+          "text": "Even after 15 min, many HSQC peaks became broadened (Fig 1D), implying the occurrence of dynamic oligomerization. After 4 hr (Fig 1E) and 9 hr (Fig 1F), most peaks became very broad and consequently the intensity became weak. After 1 d, most peaks became too broad to be detectable (Fig 1G). Furthermore, the NMR sample in pH 6.8 buffer formed hydrogels after 1 d, which could change back to solution upon shaking, similar to what was also observed on the fused in sarcoma (FUS) prion-like domain [30,49]. However, higher protein concentrations such as at 200 μM would result in the rapid precipitation with white aggregates upon dilution into the buffer at pH 6.8.",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Organized structure of distinctive morphology and function, not bounded by a lipid bilayer membrane and occurring within the cell. Includes ribosomes, the cytoskeleton and chromosomes.\" [GOC:go_curators]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": false,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:46.875Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:1990000",
+      "term_name": "amyloid fibril formation",
+      "term_namespace": "Biological process",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0001249",
+      "ec_ontology": "ECO",
+      "ec_name": "fluorescence evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r017",
+      "statement": [
+        {
+          "text": "Interestingly, as seen in S3E Fig, immediately upon dilution into the 1 mM phosphate buffer (pH 6.8), the wild type showed a large intensity of the ThT-binding induced fluorescence with the emission maximum at ~488 nm, implying its fast formation of the β-rich amyloid-like structure. After 1 d, the intensity was further increased and then reached the highest point after 2 d, followed by the reduction of the intensity afterward.",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "Although deposition of amyloid fibrils is associated with diseases, e.g. Alzheimer's disease, amyloid formation is a normal process. Disease occurs when the balance between amyloid formation and clearance is disrupted (reviewed e.g. in PMID:29654159 and PMID:28937655). An example of a normal amyloid complex is composed of human RIP1 and RIP3 kinases  (PMID:22817896).",
+      "term_def": "\"The generation of amyloid fibrils, insoluble fibrous protein aggregates exhibiting beta sheet structure, from proteins.\" [GOC:cvs, GOC:jj, GOC:ppm, GOC:sj, PMID:21148556, PMID:22817896, PMID:28937655, PMID:29654159]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": false,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:45.711Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:1990000",
+      "term_name": "amyloid fibril formation",
+      "term_namespace": "Biological process",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0001232",
+      "ec_ontology": "ECO",
+      "ec_name": "microscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r018",
+      "statement": [
+        {
+          "text": "As seen in Fig 4A–4D, after one week, the wild type and three mutants were all able to form amyloid fibrillar structures, with the widths of fibrils ranging from 15 to 30 nm, similar to the fine structures that were detected in the neuronal TDP-43 inclusions in patients’ brain tissues [57].",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "Although deposition of amyloid fibrils is associated with diseases, e.g. Alzheimer's disease, amyloid formation is a normal process. Disease occurs when the balance between amyloid formation and clearance is disrupted (reviewed e.g. in PMID:29654159 and PMID:28937655). An example of a normal amyloid complex is composed of human RIP1 and RIP3 kinases  (PMID:22817896).",
+      "term_def": "\"The generation of amyloid fibrils, insoluble fibrous protein aggregates exhibiting beta sheet structure, from proteins.\" [GOC:cvs, GOC:jj, GOC:ppm, GOC:sj, PMID:21148556, PMID:22817896, PMID:28937655, PMID:29654159]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": false,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:44.296Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0043232",
+      "term_name": "intracellular non-membrane-bounded organelle",
+      "term_namespace": "Cellular component",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0001232",
+      "ec_ontology": "ECO",
+      "ec_name": "microscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r019",
+      "statement": [
+        {
+          "text": "On the other hand, amorphous structures of diverse sizes were observed for the aggregates rapidly formed by diluting the wild type into 1 mM phosphate buffer at pH 6.8 to reach a concentration of 200 μM (Fig 4E).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "IDA",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Organized structure of distinctive morphology and function, not bounded by a lipid bilayer membrane and occurring within the cell. Includes ribosomes, the cytoskeleton and chromosomes.\" [GOC:go_curators]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": false,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:38.704Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "IDPO:0000011",
+      "term_name": "disorder to order",
+      "term_namespace": "Structural transition",
+      "term_ontology": "IDPO",
+      "ec_id": "ECO:0006204",
+      "ec_ontology": "ECO",
+      "ec_name": "far-UV circular dichroism evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 2,
+      "region_id": "DP01108r020",
+      "statement": [
+        {
+          "text": "Indeed, as characterized by CD spectroscopy, ssDNA was able to bind and trigger the significant conformational changes for the wild-type prion-like domain (S7A Fig).",
+          "type": "Results"
+        },
+        {
+          "text": "As judged from CD spectra in the presence of DPC at different ratios (Fig 7C), gradual addition of DPC induces progressive increase of the helical conformation, with the significant transition occurring over the ratios 50–100 (prion:DPC).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "disprot_namespace": "Structural transition",
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:10.898Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0003677",
+      "term_name": "DNA binding",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006204",
+      "ec_ontology": "ECO",
+      "ec_name": "far-UV circular dichroism evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r021",
+      "statement": [
+        {
+          "text": "Indeed, as characterized by CD spectroscopy, ssDNA was able to bind and trigger the significant conformational changes for the wild-type prion-like domain (S7A Fig).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Any molecular function by which a gene product interacts selectively and non-covalently with DNA (deoxyribonucleic acid).\" [GOC:dph, GOC:jl, GOC:tb, GOC:vw]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:18.841Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0003677",
+      "term_name": "DNA binding",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006165",
+      "ec_ontology": "ECO",
+      "ec_name": "nuclear magnetic resonance spectroscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r022",
+      "statement": [
+        {
+          "text": "However, upon addition of ssDNA at a ratio of 1:0.5 (protein:ssDNA), two very up-field peaks started to manifest and their intensity become much higher at a ratio of 1:1 (Fig 6A).",
+          "type": "Results"
+        },
+        {
+          "text": "Very interestingly, for the wild type, although at a ratio of 1:0.5 many peaks became too broad to be detected mostly due to the involvement in forming the large oligomer, a set of HSQC peaks is still detectable and mostly superimposable to those in the free state (Fig 6B).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Any molecular function by which a gene product interacts selectively and non-covalently with DNA (deoxyribonucleic acid).\" [GOC:dph, GOC:jl, GOC:tb, GOC:vw]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:17.966Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "IDPO:0000011",
+      "term_name": "disorder to order",
+      "term_namespace": "Structural transition",
+      "term_ontology": "IDPO",
+      "ec_id": "ECO:0006165",
+      "ec_ontology": "ECO",
+      "ec_name": "nuclear magnetic resonance spectroscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 2,
+      "region_id": "DP01108r023",
+      "statement": [
+        {
+          "text": "However, upon addition of ssDNA at a ratio of 1:0.5 (protein:ssDNA), two very up-field peaks started to manifest and their intensity become much higher at a ratio of 1:1 (Fig 6A).",
+          "type": "Results"
+        },
+        {
+          "text": "Very interestingly, for the wild type, although at a ratio of 1:0.5 many peaks became too broad to be detected mostly due to the involvement in forming the large oligomer, a set of HSQC peaks is still detectable and mostly superimposable to those in the free state (Fig 6B).",
+          "type": "Results"
+        },
+        {
+          "text": "SSP analysis and manifestation of a large amount of NOEs indicate that the membrane-interacting subdomain transforms into a well-folded structure in the membrane environment.",
+          "type": "Results"
+        },
+        {
+          "text": "Furthermore, consistent with the CD results, HSQC titrations also showed that the prion-like domain underwent conformational changes with gradual addition of DPC, as indicated by the significant shifts of some HSQC peaks (Fig 7D and 7E).",
+          "type": "Results"
+        }
+      ],
+      "cross_refs": [
+        {
+          "db": "PDB",
+          "id": "2N2C"
+        }
+      ],
+      "ec_go": "EXP",
+      "disprot_namespace": "Structural transition",
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:08.644Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0008289",
+      "term_name": "lipid binding",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006204",
+      "ec_ontology": "ECO",
+      "ec_name": "far-UV circular dichroism evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "region_id": "DP01108r024",
+      "statement": [
+        {
+          "text": "As seen in Fig 7A, in the presence of bicelle at a ratio of 1:200 (prion:bicelle), the prion-like domain has a far-UV CD spectrum very different from that in aqueous solution, with the maximal negative signal shifted from 198 to 203 nm; and a new negative signal at 222 nm, implying that the prion-like domain indeed has the subdomain which can interact with membranes to form helical conformation.",
+          "type": "Results"
+        },
+        {
+          "text": "As judged from CD spectra in the presence of DPC at different ratios (Fig 7C), gradual addition of DPC induces progressive increase of the helical conformation, with the significant transition occurring over the ratios 50–100 (prion:DPC).",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding to a lipid.\" [GOC:ai]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:16.063Z"
+      }
+    },
+    {
+      "start": 263,
+      "end": 414,
+      "reference_id": "26735904",
+      "reference_source": "pmid",
+      "reference_html": "ALS-Causing Mutations Significantly Perturb the Self-Assembly and Interaction with Nucleic Acid of the Intrinsically Disordered Prion-Like Domain of TDP-43. <i> Lim L, Wei Y, Lu Y, Song J. </i> PLoS Biol, 2016",
+      "date": "2022-02-14T09:00:00.000Z",
+      "curator_id": "esalladini",
+      "curator_name": "Edoardo Salladini",
+      "curator_orcid": "0000-0002-5152-5953",
+      "term_id": "GO:0008289",
+      "term_name": "lipid binding",
+      "term_namespace": "Molecular function",
+      "term_ontology": "GO",
+      "ec_id": "ECO:0006165",
+      "ec_ontology": "ECO",
+      "ec_name": "nuclear magnetic resonance spectroscopy evidence used in manual assertion",
+      "released": "2022_03",
+      "version": 3,
+      "cross_refs": [
+        {
+          "db": "PDB",
+          "id": "2N2C"
+        }
+      ],
+      "region_id": "DP01108r025",
+      "statement": [
+        {
+          "text": "Furthermore, in the presence of bicelle, many HSQC peaks underwent shifts and some even completely disappeared, as well as the peaks of three Trp side chains became well-separated (Fig 7B). This observation suggests that upon interacting with bicelle, each of Trp side chains has different chemical environment. Strikingly, the disappeared peaks were identified to be from residues Met307-Gln344, indicating that these residues became tightly associated with the large bicelle, consequently their HSQC peaks became too broad to be detected due to shortening of their T2 values [79].",
+          "type": "Results"
+        },
+        {
+          "text": "Furthermore, consistent with the CD results, HSQC titrations also showed that the prion-like domain underwent conformational changes with gradual addition of DPC, as indicated by the significant shifts of some HSQC peaks (Fig 7D and 7E).",
+          "type": "Results"
+        },
+        {
+          "text": "SSP analysis and manifestation of a large amount of NOEs indicate that the membrane-interacting subdomain transforms into a well-folded structure in the membrane environment.",
+          "type": "Results"
+        }
+      ],
+      "ec_go": "EXP",
+      "term_not_annotate": false,
+      "term_is_obsolete": false,
+      "term_comment": "",
+      "term_def": "\"Binding to a lipid.\" [GOC:ai]",
+      "disprot_namespace": "Disorder function",
+      "term_is_binding": true,
+      "validated": {
+        "curator_name": "Victoria Nugnes",
+        "curator_id": "vnugnes",
+        "timestamp": "2023-12-15T20:02:14.565Z"
+      }
+    }
+  ],
+  "disprot_consensus": {
+    "full": [
+      {
+        "start": 263,
+        "end": 414,
+        "type": "T"
+      }
+    ],
+    "Structural state": [
+      {
+        "start": 263,
+        "end": 414,
+        "type": "D"
+      }
+    ],
+    "Molecular function": [
+      {
+        "start": 263,
+        "end": 414,
+        "type": "F"
+      }
+    ],
+    "Cellular component": [
+      {
+        "start": 263,
+        "end": 414,
+        "type": "F"
+      }
+    ],
+    "Biological process": [
+      {
+        "start": 263,
+        "end": 414,
+        "type": "F"
+      }
+    ],
+    "Structural transition": [
+      {
+        "start": 263,
+        "end": 414,
+        "type": "T"
+      }
+    ]
+  }
+}

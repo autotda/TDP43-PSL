@@ -1,0 +1,75 @@
+{
+  "petls_version": "1.0.1",
+  "models": {
+    "labeled_psl": "Original make_restriction and build_simplex_tree functions, petls.PersistentSheafLaplacian; unchanged default C++ eigensolver.",
+    "standard_pl": "petls.Complex(simplex_tree=tree,eigs_Algorithm='selfadjoint',up_Algorithm='schur'); signed unit incidences, same graph and filtration.",
+    "edge_weighted_pl": "petls.PersistentSheafLaplacian with endpoint restriction=edge_weight; residue amplitude set to one, same float storage and C++ solver as original PSL. Degree-zero conductance is edge_weight squared.",
+    "identity_sheaf_check": "Unit scalar restrictions via PersistentSheafLaplacian, to verify equivalence against the native standard-PL class; not counted as an additional independent method."
+  },
+  "solver": {
+    "source": "Installed PETLS C++ backend, no custom NumPy/SciPy eigensolver and no replacement float64 operator",
+    "eigensolver": "Eigen SelfAdjointEigenSolver",
+    "up_algorithm": "schur",
+    "flipped": false,
+    "storage": "Installed build uses float coefficients and spectra",
+    "backend_zeroing": "round_zeros(eigs,1e-3): abs(eigenvalue)<=1e-3 replaced by zero before return",
+    "python_summary_positive_threshold": 1e-06
+  },
+  "regions": {
+    "full": [
+      1,
+      414
+    ],
+    "ctd": [
+      267,
+      414
+    ]
+  },
+  "degrees": {
+    "full": [
+      0
+    ],
+    "ctd": [
+      0,
+      1
+    ]
+  },
+  "requests": "Exactly the original metadata grids and 70 construct/degree/interval requests, including terminal a=b records",
+  "score": {
+    "terminal_weight": 0.1,
+    "component_weights": [
+      0.35,
+      0.25,
+      0.2,
+      0.2
+    ],
+    "rounding": "Original six-decimal metric and aggregate rounding",
+    "normalization": "Original WT-relative shifts, available-component renormalization, equal full/CTD mean",
+    "mapping": "clip(50+25*raw,0,100)"
+  },
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 20260324,
+    "paired": "Same interval draws across methods and constructs; identical to the retained original bootstrap design",
+    "contrast": "M337V minus the maximum of A315T/Q331K/Q343R separately within each method and each resample; then subtract control margin from PSL margin"
+  },
+  "verification": {
+    "petls_version": "1.0.1",
+    "primary_models": [
+      "labeled_psl",
+      "standard_pl",
+      "edge_weighted_pl"
+    ],
+    "primary_spectral_records": 210,
+    "archive_spectral_records_exact": 70,
+    "archive_spectral_records_total": 70,
+    "archive_max_spectrum_difference": 0.0,
+    "standard_pl_identity_sheaf_exact_records": 70,
+    "standard_pl_identity_sheaf_max_difference": 0.0,
+    "M337V_score": 50.77525027360387,
+    "M337V_top_rank_frequency": 0.8884,
+    "archived_score_difference": 0.0,
+    "archived_frequency_difference": 0.0,
+    "input_files_unchanged": true
+  }
+}

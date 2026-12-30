@@ -1,0 +1,36 @@
+﻿scheme_id,construct_id,rank,score,delta,weights
+default_weighted,M337V,1,50.7753,0.031010,d0_min_nonzero_weighted_mean:0.3500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2000 | d1_betti_estimate_weighted_mean:0.2000
+default_weighted,Q331K,2,50.4843,0.019373,d0_min_nonzero_weighted_mean:0.3500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2000 | d1_betti_estimate_weighted_mean:0.2000
+default_weighted,Q343R,3,50.4552,0.018206,d0_min_nonzero_weighted_mean:0.3500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2000 | d1_betti_estimate_weighted_mean:0.2000
+default_weighted,A315T,4,50.1412,0.005647,d0_min_nonzero_weighted_mean:0.3500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2000 | d1_betti_estimate_weighted_mean:0.2000
+default_weighted,WT,5,50.0000,0.000000,d0_min_nonzero_weighted_mean:0.3500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2000 | d1_betti_estimate_weighted_mean:0.2000
+equal_weighted,M337V,1,50.8476,0.033905,d0_min_nonzero_weighted_mean:0.2500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2500 | d1_betti_estimate_weighted_mean:0.2500
+equal_weighted,Q331K,2,50.5242,0.020970,d0_min_nonzero_weighted_mean:0.2500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2500 | d1_betti_estimate_weighted_mean:0.2500
+equal_weighted,Q343R,3,50.4884,0.019536,d0_min_nonzero_weighted_mean:0.2500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2500 | d1_betti_estimate_weighted_mean:0.2500
+equal_weighted,A315T,4,50.1594,0.006375,d0_min_nonzero_weighted_mean:0.2500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2500 | d1_betti_estimate_weighted_mean:0.2500
+equal_weighted,WT,5,50.0000,0.000000,d0_min_nonzero_weighted_mean:0.2500 | d0_max_eigenvalue_weighted_mean:0.2500 | d1_min_nonzero_weighted_mean:0.2500 | d1_betti_estimate_weighted_mean:0.2500
+single::d0_min_nonzero_weighted_mean,M337V,1,50.1139,0.004555,d0_min_nonzero_weighted_mean:1.0000
+single::d0_min_nonzero_weighted_mean,Q343R,2,50.0974,0.003894,d0_min_nonzero_weighted_mean:1.0000
+single::d0_min_nonzero_weighted_mean,Q331K,3,50.0728,0.002910,d0_min_nonzero_weighted_mean:1.0000
+single::d0_min_nonzero_weighted_mean,WT,4,50.0000,0.000000,d0_min_nonzero_weighted_mean:1.0000
+single::d0_min_nonzero_weighted_mean,A315T,5,49.9416,-0.002337,d0_min_nonzero_weighted_mean:1.0000
+single::d0_max_eigenvalue_weighted_mean,M337V,1,52.1836,0.087343,d0_max_eigenvalue_weighted_mean:1.0000
+single::d0_max_eigenvalue_weighted_mean,Q331K,2,51.3944,0.055775,d0_max_eigenvalue_weighted_mean:1.0000
+single::d0_max_eigenvalue_weighted_mean,Q343R,3,51.2724,0.050894,d0_max_eigenvalue_weighted_mean:1.0000
+single::d0_max_eigenvalue_weighted_mean,A315T,4,50.5746,0.022982,d0_max_eigenvalue_weighted_mean:1.0000
+single::d0_max_eigenvalue_weighted_mean,WT,5,50.0000,0.000000,d0_max_eigenvalue_weighted_mean:1.0000
+single::d1_min_nonzero_weighted_mean,Q343R,1,50.0518,0.002074,d1_min_nonzero_weighted_mean:1.0000
+single::d1_min_nonzero_weighted_mean,M337V,2,50.0343,0.001373,d1_min_nonzero_weighted_mean:1.0000
+single::d1_min_nonzero_weighted_mean,Q331K,3,50.0251,0.001005,d1_min_nonzero_weighted_mean:1.0000
+single::d1_min_nonzero_weighted_mean,WT,4,50.0000,0.000000,d1_min_nonzero_weighted_mean:1.0000
+single::d1_min_nonzero_weighted_mean,A315T,5,49.9317,-0.002731,d1_min_nonzero_weighted_mean:1.0000
+single::d1_betti_estimate_weighted_mean,Q331K,1,50.0272,0.001087,d1_betti_estimate_weighted_mean:1.0000
+single::d1_betti_estimate_weighted_mean,Q343R,2,50.0235,0.000939,d1_betti_estimate_weighted_mean:1.0000
+single::d1_betti_estimate_weighted_mean,M337V,3,50.0074,0.000296,d1_betti_estimate_weighted_mean:1.0000
+single::d1_betti_estimate_weighted_mean,WT,4,50.0000,0.000000,d1_betti_estimate_weighted_mean:1.0000
+single::d1_betti_estimate_weighted_mean,A315T,5,49.9654,-0.001384,d1_betti_estimate_weighted_mean:1.0000
+pca_weighted,M337V,1,50.7853,0.031414,d0_min_nonzero_weighted_mean:0.2313 | d0_max_eigenvalue_weighted_mean:0.2130 | d1_min_nonzero_weighted_mean:0.2832 | d1_betti_estimate_weighted_mean:0.2725
+pca_weighted,Q331K,2,50.4835,0.019338,d0_min_nonzero_weighted_mean:0.2313 | d0_max_eigenvalue_weighted_mean:0.2130 | d1_min_nonzero_weighted_mean:0.2832 | d1_betti_estimate_weighted_mean:0.2725
+pca_weighted,Q343R,3,50.4512,0.018048,d0_min_nonzero_weighted_mean:0.2313 | d0_max_eigenvalue_weighted_mean:0.2130 | d1_min_nonzero_weighted_mean:0.2832 | d1_betti_estimate_weighted_mean:0.2725
+pca_weighted,A315T,4,50.1403,0.005610,d0_min_nonzero_weighted_mean:0.2313 | d0_max_eigenvalue_weighted_mean:0.2130 | d1_min_nonzero_weighted_mean:0.2832 | d1_betti_estimate_weighted_mean:0.2725
+pca_weighted,WT,5,50.0000,0.000000,d0_min_nonzero_weighted_mean:0.2313 | d0_max_eigenvalue_weighted_mean:0.2130 | d1_min_nonzero_weighted_mean:0.2832 | d1_betti_estimate_weighted_mean:0.2725

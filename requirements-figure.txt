@@ -1,0 +1,4 @@
+-r requirements-native.txt
+MDAnalysis==2.11.0
+networkx==3.6.1
+biopython==1.88

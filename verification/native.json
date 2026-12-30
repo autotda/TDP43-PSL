@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "options": {
+    "native": true,
+    "extended": false,
+    "feature_shuffles": 1,
+    "dcd_frames": 1,
+    "md_steps": 2,
+    "md_case": "A315T_CTD_LCD_protein_only_cpu_probe100k",
+    "md_only": false,
+    "figure": true
+  },
+  "python": "3.11.14",
+  "versions": {
+    "numpy": "2.4.2",
+    "PyYAML": "6.0.3",
+    "petls": "1.0.1",
+    "gudhi": "3.11.0",
+    "scipy": "1.17.1",
+    "OpenMM": "8.2.0"
+  },
+  "files_verified": 109,
+  "nodes": 2070,
+  "edges": 19407,
+  "literature": {
+    "rows": 17,
+    "studies": 11
+  },
+  "max_abs_spectral_difference": 0.0,
+  "additional_controls": {
+    "baseline": {
+      "A315T": 49.93,
+      "M337V": 50.01,
+      "Q331K": 50.0,
+      "Q343R": 50.02,
+      "WT": 50.0
+    },
+    "ph_proxy": {
+      "A315T": 49.67,
+      "M337V": 50.0,
+      "Q331K": 49.67,
+      "Q343R": 50.33,
+      "WT": 50.0
+    }
+  },
+  "static": {
+    "spectra": 280,
+    "bootstrap_draws": 5000,
+    "terminal_settings": 23,
+    "grid": 125,
+    "label_permutation": {
+      "extreme": 6,
+      "total": 24,
+      "p": 0.25
+    },
+    "M337V": {
+      "labeled_psl": [
+        50.77525027360387,
+        0.8884
+      ],
+      "standard_pl": [
+        50.00461191984372,
+        0.0458
+      ],
+      "edge_weighted_pl": [
+        50.02998788366907,
+        0.0218
+      ]
+    },
+    "paired": [
+      {
+        "control": "standard_pl",
+        "contrast": "M337V_minus_strongest_other_mutant",
+        "psl_gap": 0.2909163851177965,
+        "control_gap": -0.04934788105205712,
+        "gap_improvement": 0.3402642661698536,
+        "paired_low": -0.04381542661449451,
+        "paired_high": 0.4508353758148651,
+        "psl_gap_low": -0.2524621759978643,
+        "psl_gap_high": 0.4431778894021471,
+        "control_gap_low": -0.24729743603155133,
+        "control_gap_high": 0.0025304351168347937
+      },
+      {
+        "control": "edge_weighted_pl",
+        "contrast": "M337V_minus_strongest_other_mutant",
+        "psl_gap": 0.2909163851177965,
+        "control_gap": -0.07682870915049023,
+        "gap_improvement": 0.3677450942682867,
+        "paired_low": -0.029900670939669634,
+        "paired_high": 0.4807770889318183,
+        "psl_gap_low": -0.2524621759978643,
+        "psl_gap_high": 0.4431778894021471,
+        "control_gap_low": -0.25389465370296627,
+        "control_gap_high": -0.0025102242481935496
+      }
+    ]
+  },
+  "sensitivity": {
+    "rank1_omissions": [
+      14,
+      4
+    ],
+    "random_weights": 5000,
+    "median_gap": 0.3180402946417722
+  },
+  "nulls": {
+    "interval_draws": 5000,
+    "feature_draws": 50,
+    "feature_draws_recomputed": 1
+  },
+  "dynamics": {
+    "trajectories": 8,
+    "central_chains_checked": 1730,
+    "frames_recomputed_from_coordinates": 8,
+    "cutoff_settings": 5,
+    "matched_frames": 865,
+    "summaries": [
+      {
+        "variant": "M337V",
+        "condition": "protein only",
+        "frames": 400,
+        "mean": 58.64475,
+        "median": 52.394999999999996,
+        "final": 72.25,
+        "tail_frames": 100,
+        "tail_mean": 59.7306,
+        "frames_at_ceiling": 42,
+        "frames_gt70": 102,
+        "frames_lt50": 176
+      },
+      {
+        "variant": "M337V",
+        "condition": "RNA containing",
+        "frames": 425,
+        "mean": 55.11303529411765,
+        "median": 48.22,
+        "final": 36.98,
+        "tail_frames": 100,
+        "tail_mean": 54.7668,
+        "frames_at_ceiling": 36,
+        "frames_gt70": 80,
+        "frames_lt50": 234
+      },
+      {
+        "variant": "A315T",
+        "condition": "protein only",
+        "frames": 20,
+        "mean": 61.0395,
+        "median": 54.989999999999995,
+        "final": 45.29,
+        "tail_frames": 10,
+        "tail_mean": 69.067,
+        "frames_at_ceiling": 1,
+        "frames_gt70": 3,
+        "frames_lt50": 8
+      },
+      {
+        "variant": "A315T",
+        "condition": "RNA containing",
+        "frames": 20,
+        "mean": 56.951,
+        "median": 51.22,
+        "final": 45.88,
+        "tail_frames": 10,
+        "tail_mean": 46.351,
+        "frames_at_ceiling": 2,
+        "frames_gt70": 3,
+        "frames_lt50": 9
+      }
+    ]
+  },
+  "new_integration": {
+    "case": "A315T_CTD_LCD_protein_only_cpu_probe100k",
+    "steps": 2,
+    "stride": 2,
+    "potential_energy_kJ_mol": -2277.983586412567
+  }
+}
